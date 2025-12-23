@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      body {
+        background-color: white;
+        padding: 100;
+        margin: 0;
+        font-family: "Roboto Slab", serif;
+      }
+      header {
+        background: rgb(131, 58, 180);
+        background: linear-gradient(
+          90deg,
+          rgba(131, 58, 180, 1) 0%,
+          rgba(253, 29, 29, 1) 50%,
+          rgba(252, 176, 69, 1) 100%
+        );
+        padding: 20px;
+      }
+      .headerContainer {
+        display: flex;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+      .contentHolder {
+        max-width: 900px;
+        margin: 0 auto;
+      }
+      .imgProfile {
+        width: 200px;
+        height: 200px;
+        border: 5px solid white;
+        border-radius: 100%;
+        box-shadow: 5px 5px 10px 2px rgba(84, 43, 111, 0.485);
+        transition: all;
+        transition-duration: 1s;
+      }
+      .imgProfile:hover {
+        margin-left: -10px;
+      }
+      .holderImgProfile {
+        flex: 1;
+        text-align: center;
+      }
+      .holderDetailProfile {
+        flex: 2;
+      }
+      .nameProfile {
+        font-size: 36px;
+        color: white;
+        font-weight: 600;
+      }
+      .titleProfile {
+        color: white;
+        font-size: 24px;
+      }
+      .button {
+        border: none;
+        padding: 10px 20px;
+        margin: 10px 10px 0 0;
+        font-family: "Roboto Slab", serif;
+        border-radius: 40px;
+        font-size: 16px;
+        font-weight: 600;
+        transition: all;
+        transition-duration: 1s;
+      }
+      .button.download {
+        background-color: #e7e7e7;
+        color: rgb(43, 43, 43);
+        cursor: pointer;
+      }
+      .button.hire {
+        background-color: #37bc9b;
+        color: white;
+        cursor: pointer;
+      }
+       .barContainer {
+        width: 100%;
+        height: 20px;
+        border-radius: 20px;
+        background-color: rgb(235, 233, 233);
+        position: relative;
+      }
+      .barFilling {
+        position: absolute;
+
+        height: 20px;
+        border-radius: 20px;
+        transition: all;
+        transition-duration: 1s;
+      }
+       .green {
+        background-color: rgb(30, 195, 181);
+        width: 80%;
+      }
+      .orange {
+        background-color: rgb(245, 173, 113);
+        width: 75%;
+      }
+      .purple {
+        background-color: rgb(245, 113, 225);
+        width: 70%;
+      }ul.workEx li {
+        font-size: 20px;
+        padding: 10px 0;
+      }
+      ul.workEx li:first-child {
+        padding-top: 0px;
+      }
+      .subContent {
+        font-size: 18px;
+        font-weight: 500;
+        color: rgb(53, 53, 53);
+        h3 {
+        font-weight: 600;
+      }
+      .skillBar {
+        display: block;
+        margin: 10px 0;
+      }
+      
+      }
+      span strong {
+        color: #1eb574;
+      }
+      .subWorkEx {
+        font-size: 16px;
+        color: rgb(66, 66, 66);
+        font-weight: 400;
+      }
+      footer {
+        background-color: rgb(76, 75, 75);
+        text-align: center;
+      }
+      .footerHolder {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 30px;
+      }
+      .footerName {
+        font-size: 20px;
+        font-weight: 400;
+        color: white;
+      }
+    </style>
+  </head>
+  <header>
+    <div class="headerContainer">
+      <div class="holderImgProfile">
+        <img
+          class="imgProfile"
+          src="CHRISTIAN SUSANTO.jpg"
+        />
+      </div>
+      <div class="holderDetailProfile">
+        <div class="nameProfile">Christian Susanto</div>
+        <div class="titleProfile">Front-end Developer</div>
+        <div>
+          <button class="button download">Download CV</button>
+          <button class="button hire">Hire Me</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <body>
+    <div class="contentHolder">
+      <div>
+        <h1>About me</h1>
+        <div class="subContent">
+          Front-end Developer with over 5 years of professional experience in building responsive, scalable, and user-friendly web applications. Strong background in modern JavaScript frameworks, UI/UX collaboration, and performance optimization. Experienced working in corporate, banking, and freelance environments, delivering high-quality digital products aligned with business goals.
+        </div>
+      </div>
+      <div>
+        <h1>Professional Skill</h1>
+        <div class="skillBar">
+          <h3>HTML</h3>
+          <div class="barContainer">
+            <div class="barFilling green"></div>
+          </div>
+        </div>
+        <div class="skillBar">
+          <h3>CSS</h3>
+          <div class="barContainer">
+            <div class="barFilling orange"></div>
+          </div>
+        </div>
+        <div class="skillBar">
+          <h3>Javascript</h3>
+          <div class="barContainer">
+            <div class="barFilling purple"></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h1>Work Experience</h1>
+        <ul class="workEx">
+          <li>
+            <div>
+              <span
+                >Freelance Front-end Developer at <strong>Creative Agency</strong></span
+              >
+              <br/>
+              <span class="subWorkEx"
+                >Working as an independent Front-end Developer, delivering responsive and scalable web applications
+                for various clients across multiple industries by translating UI/UX designs into clean,
+                reusable components, optimizing performance, ensuring cross-browser compatibility and accessibility,
+                collaborating directly with clients and backend teams, and managing projects from requirement gathering
+                to final delivery while maintaining high code quality and timely execution.</span
+              >
+            </div>
+          </li>
+          <li>
+            <div>
+              <span
+                >Front-end Developer at <strong>England Bank</strong></span
+              >
+              <br />
+              <span class="subWorkEx"
+                >Contributed to the development and maintenance of enterprise-level banking web applications
+                by implementing secure, high-performance front-end solutions, collaborating in Agile teams
+                with product managers and backend engineers, building reusable UI components and design systems 
+                improving overall user experience for both internal and customer-facing platforms, and ensuring
+                compliance with performance and security standards.</span
+              >
+            </div>
+          </li>
+          <li>
+            <div>
+              <span
+                >Front-end Developer at <strong>ABC Enteprise</strong></span
+              >
+              <br />
+              <span class="subWorkEx"
+                >Developed and maintained responsive web interfaces using modern JavaScript frameworks,
+                converted UI/UX designs into pixel-perfect implementations, integrated RESTful APIs,
+                improved existing codebases for better performance and maintainability, and worked closely
+                with cross-functional teams to deliver business-oriented web solutions.</span
+              >
+            </div>
+          </li>
+          <li>
+            <div>
+              <span
+                >Frontend Developer Intern at <strong>Creative Agency</strong></span
+              >
+              <br />
+              <span class="subWorkEx"
+                >Assisted senior developers in building and maintaining company web applications by
+                implementing front-end features, fixing UI bugs, learning best practices in scalable
+                front-end development, and contributing to team code reviews and documentation.</span
+              >
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </body>
+  <footer>
+    <div class="footerHolder">
+      <div class="footerName">&copy; 2025 Christian Susanto</div>
+    </div>
+  </footer>
+</html>
